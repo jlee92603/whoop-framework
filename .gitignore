@@ -17,6 +17,7 @@ cache/*
 # Allow these
 !/.gitignore
 !/README.md
+!/scripts/
 
 # Per-machine symlinks to external data/output roots and related repo clones;
 # only the _repos/ README is tracked.
