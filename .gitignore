@@ -1,0 +1,26 @@
+# .gitignore content
+venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
+
+
+# High-level directories
+data/*
+opt/*
+cache/*
+
+# Ignore everything in the repository by default
+/*
+
+# Allow these
+!/.gitignore
+!/README.md
+
+# Per-machine symlinks to external data/output roots and related repo clones;
+# only the _repos/ README is tracked.
+/data
+/data/
+/outputs
+/outputs/
